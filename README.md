@@ -1,6 +1,6 @@
 # TrustRec-HMM
 
-Code of the paper *TrustRec-HMM: A Temporal Framework Based on a Hidden Markov Model for Trust Inference for Recommendation* 
+Code of the paper *TrustRec-HMM: Hidden Markov Models of Trust and Preference Dynamics for Trust-Aware Recommendation* 
 
 ## Requirements
 
