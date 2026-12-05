@@ -10,7 +10,7 @@ Python 3.9 or later.
 pip install -r requirements.txt
 ```
 
-`trustrec_hmm.py` only needs NumPy, pandas, and SciPy. PyTorch is needed for the baselines.
+`trustrec_hmm.py` only needs NumPy, pandas, and SciPy. 
 
 ## Data
 
